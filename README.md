@@ -1,6 +1,6 @@
 # SPIN
 
-**SPIN** is a modern landing page for a streetwear clothing brand built around one idea: clothing that keeps up with every workout and every turn of the day.
+**SPIN** is a simple clothing brand built on clean designs and comfortable everyday pieces. Its graphic tees are made for people who stay on the move, from morning errands to late nights out. Each shirt is designed to feel light, fit easily, and keep up with the way you live.
 
 The page presents the brand with a bold stencil-style hero, an editorial collage, a scrolling marquee, and a shop section where tee cards flip between the front and back prints. It is fully responsive and ships with a light/dark theme toggle that remembers the visitor's choice.
 
