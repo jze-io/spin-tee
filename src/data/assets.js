@@ -1,0 +1,12 @@
+export const MODEL_IMG = "/images/model.png";
+export const MODEL_FULL_IMG = "/images/full.png";
+export const MODEL_WHITE_IMG = "/images/model-white.png";
+export const MODEL_WHITE_BACK_IMG = "/images/model-white-back.png";
+export const BACK_IMG = "/images/back.png";
+export const SPIN_MARK_DARK = "/images/spin-dark.png";
+export const SPIN_MARK_LIGHT = "/images/spin-light.png";
+export const TEE_BLACK = "/images/tee-black.png";
+export const TEE_BLACK_BACK = "/images/tee-black-back.png";
+export const TEE_WHITE = "/images/tee-white.png";
+export const TEE_WHITE_BACK = "/images/tee-white-back.png";
+export const HERO_IMG = MODEL_FULL_IMG;

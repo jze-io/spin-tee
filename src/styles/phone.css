@@ -1,0 +1,165 @@
+/* ---------- PHONE ---------- */
+@media (max-width:820.999px){
+  :root{
+    --u:calc(100vw / 390);
+    --uw:calc(100vw / 390);
+  }
+  .hero-section{
+    height:max(calc(820 * var(--u)),100svh);
+    padding-top:calc(8 * var(--u) + env(safe-area-inset-top));
+    padding-bottom:0;
+  }
+  .hero-panel{
+    height:100%;
+    margin:0 calc(8 * var(--u));
+    border-radius:calc(24 * var(--u));
+  }
+  .hero-notch{width:calc(200 * var(--u));height:calc(34 * var(--u));}
+  .hero-logo{top:calc(6 * var(--u));font-size:calc(19 * var(--u));}
+  .hero-nav-left{
+    top:calc(20 * var(--u));
+    left:calc(16 * var(--u));
+    gap:calc(14 * var(--u));
+    font-size:calc(11 * var(--u));
+  }
+  .hero-nav-left .nav-extra{display:none;}
+  .hero-nav-right{
+    top:calc(8 * var(--u));
+    right:calc(10 * var(--u));
+    gap:0;
+  }
+  .hero-nav-right > a,
+  .hero-nav-right .nav-signup{display:none;}
+  .theme-btn{
+    width:calc(34 * var(--u));
+    height:calc(34 * var(--u));
+    border-width:calc(2 * var(--u));
+  }
+  .theme-btn svg{width:calc(13 * var(--u));height:calc(13 * var(--u));}
+  .hero-headline{top:calc(70 * var(--u));font-size:calc(24 * var(--u));}
+  .hero-ctas{top:calc(148 * var(--u));}
+  .hero-ctas .pill{
+    height:calc(38 * var(--u));
+    padding:0 calc(16 * var(--u));
+    font-size:calc(11.5 * var(--u));
+  }
+  .hero-mark img{
+    top:calc(260 * var(--u));
+    width:calc(620 * var(--u));
+  }
+  .athlete-img{
+    top:calc(170 * var(--u));
+    width:calc(370 * var(--u));
+    margin-left:calc(-185 * var(--u));
+  }
+  .js .athlete-img{transform:translateY(calc(-90 * var(--u)));}
+  .hero-avatars{
+    left:calc(14 * var(--u));
+    top:auto;
+    bottom:calc(150 * var(--u) + env(safe-area-inset-bottom));
+  }
+  .avatar{
+    width:calc(34 * var(--u));
+    height:calc(34 * var(--u));
+    margin-right:calc(-10 * var(--u));
+    border-width:calc(2 * var(--u));
+  }
+  .hero-copy{display:none;}
+  .hero-video{
+    right:calc(12 * var(--u));
+    top:auto;
+    bottom:calc(16 * var(--u) + env(safe-area-inset-bottom));
+    width:calc(150 * var(--u));
+    height:calc(120 * var(--u));
+    border-radius:calc(12 * var(--u));
+  }
+
+  .collage-section{
+    height:calc(760 * var(--u));
+    padding:calc(8 * var(--u)) 0;
+  }
+  .collage-panel{
+    height:calc(744 * var(--u));
+    margin:0 calc(8 * var(--u));
+    border-radius:calc(24 * var(--u));
+  }
+  .collage-frame{width:100%;}
+  .collage-para{font-size:calc(13 * var(--u));}
+  .collage-para-top{
+    left:calc(16 * var(--u));
+    top:calc(28 * var(--u));
+    width:calc(300 * var(--u));
+  }
+  .collage-left{
+    left:calc(14 * var(--u));
+    top:calc(150 * var(--u));
+    width:calc(108 * var(--u));
+    height:calc(164 * var(--u));
+    border-radius:calc(12 * var(--u));
+  }
+  .collage-center{
+    left:calc(130 * var(--u));
+    top:calc(190 * var(--u));
+    width:calc(230 * var(--u));
+    height:calc(324 * var(--u));
+    border-radius:calc(18 * var(--u));
+  }
+  .collage-right{
+    left:calc(24 * var(--u));
+    top:calc(500 * var(--u));
+    width:calc(126 * var(--u));
+    height:calc(168 * var(--u));
+    border-radius:calc(12 * var(--u));
+  }
+  .collage-word{
+    left:calc(8 * var(--u));
+    top:calc(318 * var(--u));
+    font-size:calc(80 * var(--u));
+    -webkit-text-stroke:calc(1 * var(--u)) var(--line);
+    text-stroke:calc(1 * var(--u)) var(--line);
+  }
+  .collage-para-bottom{
+    left:calc(172 * var(--u));
+    top:calc(560 * var(--u));
+    width:calc(180 * var(--u));
+  }
+
+  .marquee-section{
+    height:calc(676 * var(--u));
+    padding:calc(8 * var(--u)) 0;
+  }
+  .marquee-panel{
+    height:calc(660 * var(--u));
+    margin:0 calc(8 * var(--u));
+    border-radius:calc(24 * var(--u));
+  }
+  .marquee-row{font-size:calc(76 * var(--u));}
+  .marquee-row-1{top:calc(22 * var(--u));}
+  .marquee-row-2{top:calc(552 * var(--u));}
+  .marquee-card{
+    top:calc(118 * var(--u));
+    width:calc(300 * var(--u));
+    height:calc(417 * var(--u));
+    border-radius:calc(18 * var(--u));
+  }
+  .marquee-head{top:calc(34 * var(--u));}
+  .marquee-tag{
+    height:calc(20 * var(--u));
+    padding:0 calc(10 * var(--u));
+    font-size:calc(10 * var(--u));
+  }
+  .marquee-title{
+    margin-top:calc(9 * var(--u));
+    font-size:calc(27 * var(--u));
+  }
+  .marquee-arch{
+    border-radius:calc(140 * var(--u)) calc(140 * var(--u)) 0 0;
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .js .anim-hidden{opacity:1;}
+  .js .athlete-img{transform:none;opacity:1;}
+  .js .collage-center-photo{opacity:1;}
+  .collage-word{animation:none;}
+}

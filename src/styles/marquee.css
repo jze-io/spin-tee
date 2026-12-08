@@ -1,0 +1,94 @@
+/* ---------- MARQUEE ---------- */
+.marquee-section{
+  position:relative;
+  height:calc(956 * var(--u));
+  padding:calc(16 * var(--u)) 0;
+}
+.marquee-panel{
+  position:relative;
+  height:calc(924 * var(--u));
+  margin:0 calc(16 * var(--u));
+  border-radius:calc(36 * var(--u));
+  overflow:hidden;
+  background:var(--panel2);
+}
+.marquee-row{
+  position:absolute;
+  left:0;
+  z-index:1;
+  width:max-content;
+  font-size:calc(140 * var(--u));
+  line-height:1;
+  font-weight:380;
+  font-stretch:112%;
+  color:var(--marquee-type);
+  text-transform:uppercase;
+  white-space:nowrap;
+  will-change:transform;
+}
+.marquee-row-1{top:calc(146 * var(--u));}
+.marquee-row-2{top:calc(646 * var(--u));}
+.marquee-repeat{display:inline-block;}
+.marquee-space{display:inline-block;width:.45em;}
+.marquee-card{
+  position:absolute;
+  z-index:2;
+  left:50%;
+  top:calc(73 * var(--u));
+  transform:translateX(-50%);
+  width:calc(503 * var(--u));
+  height:calc(699 * var(--u));
+  border-radius:calc(24 * var(--u));
+  overflow:hidden;
+  background:linear-gradient(180deg,#BA8FC7 0%,#D8C0E1 55%,#E7D7EC 100%);
+}
+.marquee-look{position:absolute;inset:0;will-change:opacity,mask;}
+.marquee-arch{
+  position:absolute;
+  z-index:3;
+  left:calc(16 * var(--u));
+  right:calc(16 * var(--u));
+  top:calc(16 * var(--u));
+  height:calc(360 * var(--u));
+  border-radius:calc(235 * var(--u)) calc(235 * var(--u)) 0 0;
+  background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.1) 60%,transparent);
+  pointer-events:none;
+}
+.marquee-head{
+  position:absolute;
+  z-index:4;
+  top:calc(59 * var(--u));
+  left:0;
+  right:0;
+  text-align:center;
+}
+.marquee-tag{
+  height:calc(23 * var(--u));
+  padding:0 calc(14 * var(--u));
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:999px;
+  background:var(--pill);
+  color:#F3E6F6;
+  font-size:calc(12 * var(--u));
+  font-weight:470;
+  letter-spacing:.01em;
+  white-space:nowrap;
+}
+.marquee-title{
+  margin:calc(14 * var(--u)) auto 0;
+  width:100%;
+  font-size:calc(41 * var(--u));
+  line-height:.93;
+  font-weight:720;
+  letter-spacing:-.035em;
+  text-transform:uppercase;
+  color:var(--ink);
+}
+.marquee-title-line{
+  display:block;
+  overflow:hidden;
+  white-space:nowrap;
+}
+
